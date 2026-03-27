@@ -11,3 +11,5 @@ Application e-commerce ShopFast - Projet Scrum
 - SHOP-1 : Panier d'achat récapitulatif
 - SHOP-6 : Page confirmation de commande
 - SHOP-7 : Notifications email après achat
+
+- SHOP-7 : Notifications email après achat - en cours
